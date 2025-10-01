@@ -1,1 +1,1 @@
-"# operis" 
+operis
